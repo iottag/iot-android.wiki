@@ -41,8 +41,9 @@
 | isTag         |   | boolean | 自分が鬼かどうか |
 
 ##footprint POST
-| point  |                      | int        | 点数計算をクライアントでする場合はここにいれておく |
+| Property Name   |             | Type       |                                                    |
 |--------|----------------------|------------|----------------------------------------------------|
+| point  |                      | int        | 点数計算をクライアントでする場合はここにいれておく |
 | side   |                      | int        |                                                    |
 | sensor |                      | Dictionary |                                                    |
 |        | pressure_thumb       | int        |                                                    |
