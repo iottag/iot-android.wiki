@@ -88,12 +88,13 @@
 ##鬼が代わったとき　GET
 
 * 誰から誰に代わったのか。
-* 鬼を返せない仕様にするため、fromが必要。fromユーザに紐づけられたセンサのMacアドレスで欲しい。
+* 鬼を返せない仕様にするため、fromが必要。fromユーザに紐づけられたセンサのMacアドレスも欲しい。
 
 | Property Name       |   | Type   |
 |---------------------|---|--------|
 | fromMacAddressRight |   | String |
 | fromMacAddressLeft  |   | String |
+| fromUserId          |   | String |
 | toUserId            |   | String |
 | fromName            |   | String |
 | toName              |   | String |
